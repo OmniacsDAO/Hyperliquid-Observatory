@@ -1,0 +1,29 @@
+# Only these inputs are needed to build and run the image.
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!tsconfig.server.json
+!vite.config.ts
+!index.html
+!server/
+!server/*.ts
+!shared/
+!shared/*.ts
+!src/
+!src/*.ts
+!src/*.tsx
+!src/*.css
+!public/
+!public/mark.svg
+!public/omniacsdao_logo.png
+!public/third-party-notices.txt
+
+# Keep operator files excluded even if the allowlist expands later.
+**/steps.txt
+**/steps.txt.*
+**/.env*
+**/.npmrc
+**/*.key
+**/*.pem
+**/.deploy*

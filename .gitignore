@@ -1,0 +1,25 @@
+# Local deployment and operator configuration
+steps.txt
+steps.txt.*
+research.txt
+research.txt.*
+.deploy/
+.deploy-backups/
+.env
+.env.*
+.envrc
+.npmrc
+*.local
+*.pem
+*.key
+*.sqlite*
+*.db
+
+# Dependencies, builds and developer outputs
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+.DS_Store
